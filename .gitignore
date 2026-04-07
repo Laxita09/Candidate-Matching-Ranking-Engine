@@ -1,0 +1,31 @@
+# Virtual environment
+myenv/
+venv/
+env/
+.venv/
+
+# Environment variables (keep secrets safe!)
+.env
+
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.pyc
+
+# Jupyter Notebooks checkpoints
+.ipynb_checkpoints/
+
+# ChromaDB local data
+chroma_db/
+*.sqlite3
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE / Editor
+.vscode/
+.idea/
+*.swp

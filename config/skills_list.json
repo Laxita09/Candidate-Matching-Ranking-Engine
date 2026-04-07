@@ -1,0 +1,5 @@
+[
+    "python", "flask", "django", "aws", "docker", "jenkins", 
+    "git", "kubernetes", "postgresql", "mysql", "mongodb", 
+    "nosql", "ci/cd", "microservices"
+]
